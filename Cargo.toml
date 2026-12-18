@@ -1,0 +1,15 @@
+[package]
+name = "rewincrypt"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/UntilSoftwareDevs/ReWinCrypt"
+description = "A fast, zero-dependency CLI replacement fully compatible with WinCrypt (.dat) vaults"
+keywords = ["wincrypt", "twofish", "scrypt", "encryption", "cli"]
+categories = ["command-line-utilities", "cryptography"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
